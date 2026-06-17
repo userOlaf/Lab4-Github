@@ -19,3 +19,20 @@ case "$1" in
         echo "Nieznana opcja. Użyj --help"
         ;;
 esac
+case "$1" in
+    --date | -d) # to obsługuje oba: --date oraz -d
+        date
+        ;;
+    --logs | -l)
+        # ... Twoja logika logów ...
+        ;;
+    --help | -h)
+        # ... Twoja pomoc ...
+        ;;
+    --init)
+        # Tutaj dopisz logikę --init (kopiowanie plików/ustawianie PATH)
+        ;;
+    --error)
+        # Tutaj dopisz logikę dla errorów
+        ;;
+esac
